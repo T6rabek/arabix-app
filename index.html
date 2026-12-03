@@ -22,10 +22,11 @@
         var dark =
           saved.theme === 'dark' ||
           (saved.theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-        var known = saved.design === 'toza' || saved.design === 'quvnoq';
-        document.documentElement.setAttribute('data-design', known ? saved.design : 'mehrob');
+        document.documentElement.setAttribute('data-design', 'toza');
+        document.documentElement.style.fontSize =
+          { normal: '100%', huge: '125%' }[saved.textSize] || '112.5%';
         document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-palette', saved.palette || 'terrakota');
+        document.documentElement.setAttribute('data-palette', 'terrakota');
       })();
       // The Android app keeps its content clear of the system bars, so the clock
       // and battery stay readable on every screen. The web keeps edge to edge.
@@ -34,12 +35,12 @@
           'width=device-width, initial-scale=1';
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-BldUjqoN.js"></script>
+    <script type="module" crossorigin src="./assets/index-BkBLM2Bu.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendor-Dx6XXxzL.js">
-    <link rel="modulepreload" crossorigin href="./assets/content-BiUWHwJP.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-D1QX7Na-.js">
+    <link rel="modulepreload" crossorigin href="./assets/content-CG7w4M7H.js">
     <link rel="stylesheet" crossorigin href="./assets/vendor-DNPLJZTR.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-BFUcssia.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-Dgr2xLKu.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
