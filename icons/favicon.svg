@@ -1,14 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <defs>
-    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5b3a8c"/>
-      <stop offset="1" stop-color="#25143f"/>
-    </linearGradient>
-  </defs>
-  <rect width="100" height="100" rx="22" fill="url(#night)"/>
-  <g id="lamp">
-    <circle cx="50" cy="50" r="30" fill="#f6d98a" opacity="0.18"/>
-    <path fill="#e2c48c" stroke="#e2c48c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M50 12v12M36 28h28l-4 8H40zM40 36c-12 10-12 28 2 38h16c14-10 14-28 2-38zM40 78h20l4 8H36z"/>
-    <path fill="#d9622f" d="M50 44c9 10 8 20 0 22-8-2-9-12 0-22z"/>
+  <rect width="100" height="100" rx="22" fill="#801401"/>
+  <g id="mark">
+    <path fill="#ffffff" d="M47.5 36C40 28 28 27 17 31v39c11-4 23-3 30.5 5z"/>
+    <path fill="#f6cdc5" d="M52.5 36C60 28 72 27 83 31v39c-11-4-23-3-30.5 5z"/>
   </g>
 </svg>
